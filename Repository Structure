@@ -1,0 +1,50 @@
+gai-flood-robustness/
+├─ README.md
+├─ LICENSE
+├─ CITATION.cff
+├─ CONTRIBUTING.md
+├─ CODE_OF_CONDUCT.md
+├─ .gitignore
+├─ requirements.txt
+├─ environment.yml
+├─ Makefile
+├─ pyproject.toml
+├─ setup.cfg
+├─ src/
+│  ├─ gai_flood/
+│  │  ├─ __init__.py
+│  │  ├─ alt_hypothesis.py           # AlternativeHypothesisTester
+│  │  ├─ false_positives.py          # FalsePositiveAnalyzer
+│  │  ├─ uncertainty.py              # UncertaintyQuantifier
+│  │  ├─ flood_events.py             # AdditionalFloodTester
+│  │  ├─ method_compare.py           # MethodComparer
+│  │  ├─ transferability.py          # SpatialTransferabilityTester
+│  │  ├─ utils.py                    # EE init, logging, sampling helpers
+│  │  └─ config.py                   # Centralized parameters
+│  └─ cli/
+│     └─ run_assessment.py           # Entry-point CLI
+├─ notebooks/
+│  ├─ 01_quickstart.ipynb
+│  ├─ 02_alt_hypotheses_demo.ipynb
+│  ├─ 03_false_positive_workflow.ipynb
+│  ├─ 04_uncertainty_and_sensitivity.ipynb
+│  └─ 05_event_comparison_and_transfer.ipynb
+├─ data/
+│  ├─ external/
+│  │  └─ FloodExtentFlorence.tif     # (placeholder path; not tracked)
+│  ├─ interim/.gitkeep
+│  └─ processed/.gitkeep
+├─ configs/
+│  ├─ default.yaml
+│  └─ waccamaw_2018.yaml
+├─ docs/
+│  ├─ index.md
+│  ├─ methodology.md
+│  ├─ data_sources.md
+│  ├─ uncertainty.md
+│  ├─ results_templates.md
+│  └─ figures/
+└─ tests/
+   ├─ test_alt_hypothesis.py
+   ├─ test_uncertainty.py
+   └─ test_utils.py
