@@ -46,5 +46,6 @@ gai-flood-robustness/
 │  └─ figures/
 └─ tests/
    ├─ test_alt_hypothesis.py
+Note: The data/external will contain your local path to the NC Flood raster. Use .gitignore to avoid committing large or restricted data.
    ├─ test_uncertainty.py
    └─ test_utils.py
